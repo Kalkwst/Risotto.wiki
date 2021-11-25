@@ -21,7 +21,7 @@ Checks if all elements in the sequence are equal.
 
 # AllEqual()
 
-Checks if all of the elements in the sequence are equal.
+Determines whether all of the elements in the sequence are equal.
 
 ```csharp
 public static bool AllEqual<TSource>(this IEnumerable<TSource> source);
@@ -60,10 +60,13 @@ int[] notEqualSource = new int[]{1, 1, 1, 2, 1, 1, 1, 1};
 
 ### Remarks
 
-Enumeration is terminated as soon as a matching element is found.
+Enumeration is terminated as soon as a non-matching element is found.
 
 Elements are compared to the first value of the sequence by using the default equality comparer [EqualityComparer<T>.Default](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.equalitycomparer-1.default?view=net-6.0)
+
 # AllEqual(IEqualityComparer<T> comparer) for `T`, the type of values in the sequence.
+
+Determines whether all of the elements of the sequence are equal, by using a specified [IEqualityComparer<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0).
 
 # AllEqual(Func<TSource, TValue> predicate)
 
