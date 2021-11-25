@@ -1,1 +1,1 @@
-# LINQ Extensions Documentation
+# LINQ Extensions
