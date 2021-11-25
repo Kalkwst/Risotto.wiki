@@ -1,1 +1,4 @@
 # LINQ Extensions
+
+## AllEqual
+
