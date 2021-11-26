@@ -8,7 +8,7 @@ Checks if all elements in the sequence are equal.
 - [AllEqual()](#allequal)
 - [AllEqual(IEqualityComparer<T> comparer)](#allequaliequalitycomparert-comparer)
 - [AllEqual(Func<TSource, TValue> predicate)](#allequalfunctsource-tvalue-predicate)
-- [AllEqual(Func<TSource, TValue> predicate, IEqualityComparer<TValue> predicate)](#allequalfunctsource-tvalue-predicate-iequalitycomparertvalue-predicate)
+- [AllEqual(Func<TSource, TValue> predicate, IEqualityComparer<TValue> comparer)](#allequalfunctsource-tvalue-predicate-iequalitycomparertvalue-comparer)
 
 # Overloads
 
@@ -218,6 +218,117 @@ Enumeration is terminated as soon as a non-matching element is found.
 
 # AllEqual(Func<TSource, TValue> predicate)
 
-# AllEqual(Func<TSource, TValue> predicate, IEqualityComparer<TValue> predicate)
+Determines whether all of the elements of the sequence are equal, after applying a transformation on each element of the sequence, using the provided `predicate`.
 
+```csharp
+public static bool AllEqual<TSource, TValue>(IEnumerable<TSource> source, Func<TSource, TValue> predicate);
+```
 
+### Type Parameters
+
+**`TSource`**
+<br/>The type of the elements of `source`.
+
+**`TResult`**
+<br/>The type of the value returned by the `predicate`.
+
+### Parameters
+**`source`** [IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0) \<TSource\>
+<br/> A sequence of values to determine if they are all equal.
+
+**`predicate`** [Func](https://docs.microsoft.com/en-us/dotnet/api/system.func-2?view=net-6.0) \<TSource, TResult\>
+<br/> A transform function to apply to each element.
+
+### Returns
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean?view=net-6.0)
+
+`true` if all of the source sequence elements are equal; `false` otherwise.
+
+### Exceptions
+[ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentnullexception?view=net-6.0)
+
+`source` is `null`
+
+\- or -
+
+`predicate` is `null`
+
+### Example
+
+The following code example demonstrates how to use [AllEqual(Func<TSource, TValue> predicate)](#allequalfunctsource-tvalue-predicate) to determine whether all of the elements in a sequence are equal, after projecting a `predicate` over the sequence.
+
+```csharp
+int[] equalValues = new int[]{2, 2, 2, 2, 2, 2, 2, 2, 2, 2};
+equalValues.AllEqual(x => x * x);
+//=> True
+
+IEnumerable<int> nonEqualValues = Enumerable.Range(1, 10);
+nonEqualValues .AllEqual(x => x * x);
+//=> False
+```
+
+### Remarks
+
+Enumeration is terminated as soon as a non-matching element is found.
+
+# AllEqual(Func<TSource, TValue> predicate, IEqualityComparer<TValue> comparer)
+
+Determines whether all of the elements of the sequence are equal by using a specified [IEqualityComparer<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0), after applying a transformation on each element of the sequence, using the provided `predicate`.
+
+```csharp
+public static bool AllEqual<TSource, TValue>(IEnumerable<TSource> source, Func<TSource, TValue> predicate, IEqualityComparer<TValue> comparer);
+```
+
+### Type Parameters
+
+**`TSource`**
+<br/>The type of the elements of `source`.
+
+**`TResult`**
+<br/>The type of the value returned by the `predicate`.
+
+### Parameters
+**`source`** [IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0) \<TSource\>
+<br/> A sequence of values to determine if they are all equal.
+
+**`predicate`** [Func](https://docs.microsoft.com/en-us/dotnet/api/system.func-2?view=net-6.0) \<TSource, TResult\>
+<br/> A transform function to apply to each element.
+
+**`comparer`** [IEqualityComparer](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0) \<TSource\>
+<br/> An equality comparer to compare values.
+
+### Returns
+[Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean?view=net-6.0)
+
+`true` if all of the source sequence elements are equal; `false` otherwise.
+
+### Exceptions
+[ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentnullexception?view=net-6.0)
+
+`source` is `null`
+
+\- or -
+
+`predicate` is `null`
+
+\- or -
+
+`comparer` is `null`
+
+### Example
+
+The following code example demonstrates how to use [AllEqual(Func<TSource, TValue> predicate)](#allequalfunctsource-tvalue-predicate) to determine whether all of the elements in a sequence are equal, after projecting a `predicate` over the sequence, with a custom [IEqualityComparer<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0).
+
+```csharp
+int[] equalValues = new int[]{1, 2, 3, 4, 5};
+equalValues.AllEqual(x => x * x, new ModuloComparer());
+//=> True
+
+int[] nonEqualValues = new int[]{1, 2, 3, 4, 5};
+nonEqualValues.AllEqual(x => x * x * x, new ModuloComparer());
+//=> False
+```
+
+### Remarks
+
+Enumeration is terminated as soon as a non-matching element is found.
