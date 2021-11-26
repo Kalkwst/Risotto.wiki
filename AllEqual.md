@@ -12,12 +12,12 @@ Checks if all elements in the sequence are equal.
 
 # Overloads
 
-|Overload|Description|
-|:------|:--|
-|[AllEqual()](#allequal)|Iterates through all of the elements in the sequence and validates if they are all equal.|
-|[AllEqual(IEqualityComparer<T> comparer)](#allequaliequalitycomparert-comparer)|Iterates through all of the elements in the sequence and validates if they are all equal based on the provided `comparer`.|
-|[AllEqual(Func<TSource, TValue> predicate)](#allequalfunctsource-tvalue-predicate)|Iterates through all of the elements in the sequence and validates if they are all equal, after applying the provided `predicate` on each element of the sequence.|
-|[AllEqual(Func<TSource, TValue> predicate, IEqualityComparer<TValue> predicate)](#allequalfunctsource-tvalue-predicate-iequalitycomparertvalue-predicate)|Iterates through all of the elements in the sequence and validates if they are all equal, after applying the provided `predicate` on each element of the sequence, based on the provided `comparer`.|
+| Overload                                                                                                                                                  | Description                                                                                                                                                                                          |
+| :-------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [AllEqual()](#allequal)                                                                                                                                   | Iterates through all of the elements in the sequence and validates if they are all equal.                                                                                                            |
+| [AllEqual(IEqualityComparer<T> comparer)](#allequaliequalitycomparert-comparer)                                                                           | Iterates through all of the elements in the sequence and validates if they are all equal based on the provided `comparer`.                                                                           |
+| [AllEqual(Func<TSource, TValue> predicate)](#allequalfunctsource-tvalue-predicate)                                                                        | Iterates through all of the elements in the sequence and validates if they are all equal, after applying the provided `predicate` on each element of the sequence.                                   |
+| [AllEqual(Func<TSource, TValue> predicate, IEqualityComparer<TValue> predicate)](#allequalfunctsource-tvalue-predicate-iequalitycomparertvalue-predicate) | Iterates through all of the elements in the sequence and validates if they are all equal, after applying the provided `predicate` on each element of the sequence, based on the provided `comparer`. |
 
 # AllEqual()
 
@@ -64,9 +64,9 @@ Enumeration is terminated as soon as a non-matching element is found.
 
 Elements are compared to the first value of the sequence by using the default equality comparer [EqualityComparer<T>.Default](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.equalitycomparer-1.default?view=net-6.0)
 
-# AllEqual(IEqualityComparer<T> comparer) for `T`, the type of values in the sequence.
+# AllEqual(IEqualityComparer<T> comparer)
 
-Determines whether all of the elements of the sequence are equal, by using a specified [IEqualityComparer<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0).
+Determines whether all of the elements of the sequence are equal, by using a specified [IEqualityComparer<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0), for `T`, the type of values in the sequence.
 
 ```csharp
 public static bool AllEqual<TSource>(this IEnumerable<TSource> source, IEqualityComparer<TSource> comparer);
