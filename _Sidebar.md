@@ -2,11 +2,4 @@
 
 ## Features
 
-### LINQ Extensions
-
-<details>
-  <summary>View</summary>
-
-#### [AllEqual]()
-
-</details>
+### [LINQ Extensions](https://github.com/Kalkwst/Risotto/wiki/LINQ-Extensions)
