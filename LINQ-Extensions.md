@@ -5,3 +5,7 @@ Checks if all elements in a sequence are equal. This operator can be provided wi
 ## [AllUnique](https://github.com/Kalkwst/Risotto/wiki/AllUnique)
 
 Determines whether all of the elements in the sequence are unique. This operator can be provided with a custom predicate to perform on all elements of the sequence before the equality check.
+
+## [AtLeast](https://github.com/Kalkwst/Risotto/wiki/AtLeast)
+
+Determines whether the number of elements in the sequence is at least equal to a given threshold. 
