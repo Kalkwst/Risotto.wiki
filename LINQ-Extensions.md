@@ -1,5 +1,1 @@
-# AllEqual
-
-Checks if all elements in the sequence are equal
-
-## Overloads
+## [AllEqual](https://github.com/Kalkwst/Risotto/wiki/AllEqual)
