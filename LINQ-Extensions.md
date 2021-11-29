@@ -9,3 +9,7 @@ Determines whether all of the elements in the sequence are unique. This operator
 ## [AtLeast](https://github.com/Kalkwst/Risotto/wiki/AtLeast)
 
 Determines whether the number of elements in the sequence is at least equal to a given threshold. 
+
+## [AtMost](https://github.com/Kalkwst/Risotto/wiki/AtMost)
+
+Determines whether the number of elements in the sequence is at most equal to a given threshold. 
