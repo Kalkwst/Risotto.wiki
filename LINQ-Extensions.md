@@ -13,3 +13,7 @@ Determines whether the number of elements in the sequence is at least equal to a
 ## [AtMost](https://github.com/Kalkwst/Risotto/wiki/AtMost)
 
 Determines whether the number of elements in the sequence is at most equal to a given threshold. 
+
+## [Attempt](https://github.com/Kalkwst/Risotto/wiki/Attempt)
+
+Asserts that all elements of the sequence are handled properly, otherwise throws an [Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception?view=net-6.0).
