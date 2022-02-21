@@ -34,3 +34,6 @@ Remove all "falsy" values from the source sequence.
 
 Determine whether a sequence is contained within another
 
+## [ContainsAny](https://github.com/Kalkwst/Risotto/wiki/ContainsAny)
+
+Determine whether any element of a sequence is contained within another
