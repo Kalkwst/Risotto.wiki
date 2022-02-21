@@ -29,3 +29,8 @@ Batches the source sequence into sized chunks and optionally applies a projectio
 ## [Compact](https://github.com/Kalkwst/Risotto/wiki/Compact)
 
 Remove all "falsy" values from the source sequence.
+
+## [ContainsAll](https://github.com/Kalkwst/Risotto/wiki/ContainsAll)
+
+Determine whether a sequence is contained within another
+
