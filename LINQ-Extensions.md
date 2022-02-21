@@ -17,3 +17,7 @@ Determines whether the number of elements in the sequence is at most equal to a 
 ## [Attempt](https://github.com/Kalkwst/Risotto/wiki/Attempt)
 
 Asserts that all elements of the sequence are handled properly, otherwise throws an [Exception](https://docs.microsoft.com/en-us/dotnet/api/system.exception?view=net-6.0).
+
+## [Bifurcate](https://github.com/Kalkwst/Risotto/wiki/Bifurcate)
+
+Splits the values of the source sequence into two groups, based on the result of the provided filtering function.
