@@ -25,3 +25,7 @@ Splits the values of the source sequence into two groups, based on the result of
 ## [Chunk](https://github.com/Kalkwst/Risotto/wiki/Chunk)
 
 Batches the source sequence into sized chunks and optionally applies a projection on each chunk.
+
+## [Compact](https://github.com/Kalkwst/Risotto/wiki/Compact)
+
+Remove all "falsy" values from the source sequence.
