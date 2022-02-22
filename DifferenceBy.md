@@ -6,17 +6,7 @@ Returns the difference between two sequences, after applying the provided transf
 - [Definition](#definition)
 - [Overloads](#overloads)
 - [DifferenceBy(IEnumerable<TSource> target, Func<TSource, TResult> fn)](#differencebyienumerabletsource-target-functsource-tresult-fn)
-    - [Type Parameters](#type-parameters)
-    - [Parameters](#parameters)
-    - [Returns](#returns)
-    - [Exceptions](#exceptions)
-    - [Example](#example)
 - [DifferenceBy(IEnumerable<TSource> target, Func<TSource, TResult> fn, EqualityComparer<TResult> comparer)](#differencebyienumerabletsource-target-functsource-tresult-fn-equalitycomparertresult-comparer)
-    - [Type Parameters](#type-parameters-1)
-    - [Parameters](#parameters-1)
-    - [Returns](#returns-1)
-    - [Exceptions](#exceptions-1)
-    - [Example](#example-1)
 
 # Overloads
 
