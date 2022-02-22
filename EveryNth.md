@@ -1,6 +1,6 @@
 # Definition
 
-Returns every nth element in the sequence.
+Returns every `nth` element in the sequence.
 
 **In this page**
 - [Definition](#definition)
