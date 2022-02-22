@@ -39,7 +39,7 @@ public static IEnumerable<TResult> DifferenceBy<TSource, TResult>(this IEnumerab
 <br/> A transform function to apply to each element of the difference.
 
 ### Returns
-[IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0)\<IEnumerable\<TResult\>\>
+[IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0)\<TResult\>
 <br/> A sequence containing all of the elements of the difference, after the projection function is applied.
 
 ### Exceptions
