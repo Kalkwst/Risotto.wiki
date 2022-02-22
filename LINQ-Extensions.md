@@ -42,6 +42,6 @@ Determine whether any element of a sequence is contained within another
 
 Determines whether or not the number of elements in the sequence is between an inclusive range of lower and upper integer limits.
 
-# [CountBy](https://github.com/Kalkwst/Risotto/wiki/CountBy)
+## [CountBy](https://github.com/Kalkwst/Risotto/wiki/CountBy)
 
 Apply a key generating function to each element of a sequence and returns a sequence of unique keys and their number of occurrences in the original sequence.
