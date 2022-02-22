@@ -56,6 +56,10 @@ var distinct = source.DistinctBy(word => word.Length);
 //=> [ "cat", "duck", "squid" ]
 ```
 
+### Remarks
+
+This operation uses deferred execution and streams the results, although a set of already-seen keys is retained. If a key is seen multiple times, only the first element with that key is returned.
+
 # DistinctBy(Func<TSource, TKey> transformer, IEqualityComparer<TKey>? comparer)
 
 Returns all distinct elements of the given source, where distinctiveness is determined by a transformation and the specified comparer for the transformed type.
@@ -98,3 +102,7 @@ string[] source = { "dog", "DOG", "duck", "duck", "whale" };
 var distinct = source.DistinctBy(word => word, StringComparer.OrdinalIgnoreCase);
 //=> [ "dog", "duck", "whale" ]
 ```
+
+### Remarks
+
+This operation uses deferred execution and streams the results, although a set of already-seen keys is retained. If a key is seen multiple times, only the first element with that key is returned.
