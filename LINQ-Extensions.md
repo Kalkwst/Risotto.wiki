@@ -57,3 +57,7 @@ Returns the difference between two sequences, after applying the provided transf
 ## [DistinctBy](https://github.com/Kalkwst/Risotto/wiki/DistinctBy)
 
 Returns all distinct elements of the given source, where distinctiveness is determined by a transformation.
+
+## [EveryNth](https://github.com/Kalkwst/Risotto/wiki/EveryNth)
+
+Returns every `nth` element in the sequence.
