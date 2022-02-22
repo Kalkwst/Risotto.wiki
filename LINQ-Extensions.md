@@ -53,3 +53,7 @@ Calculates the difference between two arrays, without filtering duplicate values
 ## [DifferenceBy](https://github.com/Kalkwst/Risotto/wiki/DifferenceBy)
 
 Returns the difference between two sequences, after applying the provided transformer function to each element of both.
+
+## [DistinctBy](https://github.com/Kalkwst/Risotto/wiki/DistinctBy)
+
+Returns all distinct elements of the given source, where distinctiveness is determined by a transformation.
