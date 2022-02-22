@@ -45,3 +45,7 @@ Determines whether or not the number of elements in the sequence is between an i
 ## [CountBy](https://github.com/Kalkwst/Risotto/wiki/CountBy)
 
 Apply a key generating function to each element of a sequence and returns a sequence of unique keys and their number of occurrences in the original sequence.
+
+## [Difference](https://github.com/Kalkwst/Risotto/wiki/Difference)
+
+Calculates the difference between two arrays, without filtering duplicate values and using an optional custom `comparer`.
