@@ -6,17 +6,7 @@ Calculates the difference between two arrays, without filtering duplicate values
 - [Definition](#definition)
 - [Overloads](#overloads)
 - [Difference(IEnumerable<T> target)](#differenceienumerablet-target)
-    - [Type Parameters](#type-parameters)
-    - [Parameters](#parameters)
-    - [Returns](#returns)
-    - [Exceptions](#exceptions)
-    - [Example](#example)
 - [Difference(IEnumerable<T> target, IEqualityComparer<T> comparer)](#differenceienumerablet-target-iequalitycomparert-comparer)
-    - [Type Parameters](#type-parameters-1)
-    - [Parameters](#parameters-1)
-    - [Returns](#returns-1)
-    - [Exceptions](#exceptions-1)
-    - [Example](#example-1)
 
 # Overloads
 |Overload|Description|
