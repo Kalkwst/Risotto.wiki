@@ -49,3 +49,7 @@ Apply a key generating function to each element of a sequence and returns a sequ
 ## [Difference](https://github.com/Kalkwst/Risotto/wiki/Difference)
 
 Calculates the difference between two arrays, without filtering duplicate values and using an optional custom `comparer`.
+
+## [DifferenceBy](https://github.com/Kalkwst/Risotto/wiki/DifferenceBy)
+
+Returns the difference between two sequences, after applying the provided transformer function to each element of both.
