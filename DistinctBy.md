@@ -37,6 +37,10 @@ public static IEnumerable<TSource> DistinctBy<TSource, TKey>(this IEnumerable<TS
 **`transformer`** [Func](https://docs.microsoft.com/en-us/dotnet/api/system.func-2?view=net-6.0) \<TSource, TKey\>
 <br/> A transform function to apply to each element of the sequence.
 
+### Returns
+[IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0)\<TResult\>
+<br/> A sequence consisting of distinct elements from the source, comparing them by the specified key transformation.
+
 ### Exceptions
 [ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentnullexception?view=net-6.0)
 <br/> `source` is `null`
@@ -84,6 +88,10 @@ public static IEnumerable<TSource> DistinctBy<TSource, TKey>(this IEnumerable<TS
 
 **`comparer`**[IEqualityComparer](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.iequalitycomparer-1?view=net-6.0)
 <br/> An equality comparer to compare values.
+
+### Returns
+[IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0)\<TResult\>
+<br/> A sequence consisting of distinct elements from the source, comparing them by the specified key transformation.
 
 ### Exceptions
 [ArgumentNullException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentnullexception?view=net-6.0)
