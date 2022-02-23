@@ -61,3 +61,7 @@ Returns all distinct elements of the given source, where distinctiveness is dete
 ## [EveryNth](https://github.com/Kalkwst/Risotto/wiki/EveryNth)
 
 Returns every `nth` element in the sequence.
+
+## [Exactly](https://github.com/Kalkwst/Risotto/wiki/Exactly)
+
+Determines whether or not the number of elements in the sequence is equal to the given limit.
