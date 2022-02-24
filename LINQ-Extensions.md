@@ -65,3 +65,7 @@ Returns every `nth` element in the sequence.
 ## [Exactly](https://github.com/Kalkwst/Risotto/wiki/Exactly)
 
 Determines whether or not the number of elements in the sequence is equal to the given limit.
+
+## [Slice](https://github.com/Kalkwst/Risotto/wiki/Slice)
+
+Extracts a section of the calling sequence and returns a new sequence.
