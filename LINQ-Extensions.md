@@ -69,3 +69,7 @@ Determines whether or not the number of elements in the sequence is equal to the
 ## [Slice](https://github.com/Kalkwst/Risotto/wiki/Slice)
 
 Extracts a section of the calling sequence and returns a new sequence.
+
+## [TakeLast](https://github.com/Kalkwst/Risotto/wiki/TakeLast)
+
+Returns the specified number of contiguous elements from the end of a sequence.
