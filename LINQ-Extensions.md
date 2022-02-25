@@ -58,6 +58,11 @@ Returns the difference between two sequences, after applying the provided transf
 
 Returns all distinct elements of the given source, where distinctiveness is determined by a transformation.
 
+## [EndsWith](https://github.com/Kalkwst/Risotto/wiki/EndsWith)
+
+Determines whether the end of the first sequence is equivalent to the second sequence, 
+optionally using a custom equality comparer.
+
 ## [EveryNth](https://github.com/Kalkwst/Risotto/wiki/EveryNth)
 
 Returns every `nth` element in the sequence.
