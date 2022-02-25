@@ -5,15 +5,15 @@ Returns the specified number of contiguous elements from the end of a sequence.
 **In this page**
 - [Definition](#definition)
 - [Overloads](#overloads)
-- [public static IEnumerable<T> TakeLast<T>(int n)](#public-static-ienumerablet-takelasttint-n)
+- [TakeLast(int n)](#public-static-ienumerablet-takelasttint-n)
 
 # Overloads
 
 |Overload|Description|
 |:---|:---|
-|[public static IEnumerable<T> TakeLast<T>(int n)](#public-static-ienumerablet-takelasttint-n)|Returns the specified number of contiguous elements from the end of a sequence.|
+|[TakeLast(int n)](#public-static-ienumerablet-takelasttint-n)|Returns the specified number of contiguous elements from the end of a sequence.|
 
-# public static IEnumerable<T> TakeLast<T>(int n)
+# TakeLast<T>(int n)
 
 Returns the specified number of contiguous elements from the end of a sequence.
 
