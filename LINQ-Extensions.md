@@ -71,6 +71,10 @@ Returns every `nth` element in the sequence.
 
 Determines whether or not the number of elements in the sequence is equal to the given limit.
 
+## [Index](https://github.com/Kalkwst/Risotto/wiki/Index)
+
+Returns a sequence of KeyValue pairs where the key is the zero-based index of the value in the source sequence.
+
 ## [Slice](https://github.com/Kalkwst/Risotto/wiki/Slice)
 
 Extracts a section of the calling sequence and returns a new sequence.
