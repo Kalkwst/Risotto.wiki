@@ -95,3 +95,51 @@ public class Example
 }
 
 ```
+
+The following example demonstrates how to decorate a new empty list, add, remove and insert a simple object in a PredicatedList.
+
+```csharp
+using System;
+using System.Collections.Generic;
+using Risotto.Collection;
+using Risotto.Functors;
+
+public class PCPart : IEquatable<PCPart>
+{
+    public int PartId { get; set; }
+
+    public string PartName { get; set; }
+
+    public override string ToString()
+    {
+        return "ID: " + PartId + " Name: " + PartName;
+    }
+
+    public override bool Equals(object obj)
+    {
+        if (obj == null || GetType() != obj.GetType())
+        {
+            return false;
+        }
+
+        PCPart objAsPart = obj as PCPart;
+        if (objAsPart == null)
+            return false;
+        else
+            return base.Equals(obj);
+    }
+
+    public override int GetHashCode()
+    {
+        return PartId;
+    }
+
+    public bool Equals(PCPart other)
+    {
+        if (other == null)
+            return false;
+
+        return (this.PartId.Equals(other.PartId));
+    }
+}
+```
