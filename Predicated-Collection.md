@@ -203,3 +203,11 @@ public class Example
         //=> added = false
 }
 ```
+
+## Methods
+
+|Method|Description|
+|:--|:--|
+|Add(T)|Adds an object to the PredicatedCollection\<T\>.|
+|AddRange(ICollection\<T\>)|Adds the elements of the specified collection to the end of the PredicatedCollection\<T\>.|
+|TryAdd(T)|Attempts to add the specified object to the collection.|
