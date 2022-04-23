@@ -96,7 +96,7 @@ public class Example
 
 ```
 
-The following example demonstrates how to decorate a new empty list, add, remove and insert a simple object in a PredicatedList.
+The following example demonstrates how to decorate a new empty list, add, add a range and try to add a simple object in a PredicatedCollection.
 
 ```csharp
 using System;
@@ -141,5 +141,65 @@ public class PCPart : IEquatable<PCPart>
 
         return (this.PartId.Equals(other.PartId));
     }
+}
+
+public class Example 
+{
+    public static void Main()
+    {
+        // Create a list of PC parts
+        List<PCPart> parts = new List<PCPart>();
+
+        // Create a new Predicate to validate the objects
+        // added to the list.
+        NotNullPredicate<PCPart> predicate = new NotNullPredicate<PCPart>();
+
+        // Decorate the parts list in order to become a PredicatedCollection
+        PredicatedCollection decorated = PredicatedCollection<PCPart>.GetCollection(list, predicate);
+
+        // Add parts to the collection
+        decorated.Add(new PCPart(){PartId = 1234, PartName="cpu"});
+        decorated.Add(new PCPart(){PartId = 1233, PartName="gpu"});
+        decorated.Add(new PCPart(){PartId = 3242, PartName="memory"});
+        decorated.Add(new PCPart(){PartId = 8430, PartName="mobo"});
+
+        foreach (PCPart item in decorated)
+        {
+            Console.WriteLine(item);
+        }
+
+        /*
+         ID: 1234 Name: cpu
+         ID: 1233 Name: gpu
+         ID: 3242 Name: memory
+         ID: 8430 Name: mobo
+        */
+
+        // Add a range of new elements in the predicated collection
+        decorated.AddRange(parts);
+
+        foreach (PCPart item in decorated)
+        {
+            Console.WriteLine(item);
+        }
+
+        /*
+         ID: 1234 Name: cpu
+         ID: 1233 Name: gpu
+         ID: 3242 Name: memory
+         ID: 8430 Name: mobo
+         ID: 1234 Name: cpu
+         ID: 1233 Name: gpu
+         ID: 3242 Name: memory
+         ID: 8430 Name: mobo
+        */
+
+        // Try to add a new valid element in the predicated collection
+        var added = decorated.TryAdd(new PCItem({PartId = 3289, PartName="CPU Fan"}));
+        //=> added = true
+
+        // Try to add a new invalid element in the predicated collection
+        added = decorated.TryAdd(null);
+        //=> added = false
 }
 ```
