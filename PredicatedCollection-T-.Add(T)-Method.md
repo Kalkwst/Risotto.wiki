@@ -16,11 +16,15 @@ public void Add(T item);
 ```
 
 ### Parameters
+
 **`item`** T
+
 The object to add to the [PredicatedCollection\<T\>](https://github.com/Kalkwst/Risotto/wiki/Predicated-Collection).
 
 ### Exceptions
+
 [ArgumentException](https://docs.microsoft.com/en-us/dotnet/api/system.argumentexception?view=net-6.0)
+
 The collection's internal predicate did not evaluate the item as `true`.
 
 ## See also
