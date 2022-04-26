@@ -4,8 +4,10 @@
 Namespace: Risotto.Collections
 
 **In this article**
-Definition
-See also
+
+  [Definition](#definition)
+
+  [See also](#see-also)
 
 Adds an item to the PredicatedCollection<T> after it is validated by the collection's predicate.
 
