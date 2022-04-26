@@ -1,4 +1,4 @@
-# PredicatedCollection<T>.Add(T) Method
+# PredicatedCollection\<T\>.Add(T) Method
 
 ## Definition
 Namespace: Risotto.Collections
